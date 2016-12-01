@@ -1,0 +1,8 @@
+Isso acontece quando há outro servidor utilizando a mesma porta reservada para o Pivotal Server.
+
+## Cenários típicos
+* Já existe o Apache Tomcat instalado e configurado para que seu serviço inicialize junto com o computador;
+
+## Troubleshooting
+1. Pare todos os servidores que porventura estiverem rodando;
+
