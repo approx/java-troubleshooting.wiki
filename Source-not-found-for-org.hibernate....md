@@ -29,3 +29,5 @@ org.hibernate.SessionFactory
       <scope>default</scope>
      </dependency>
      ```
+
+4. *Solução botão-vermelho*: Desinstale a IDE e reinstale-a.
