@@ -1,1 +1,1 @@
-Welcome to the java-troubleshooting wiki!
+Confira as páginas ao lado ou informe a mensagem de erro na busca.
