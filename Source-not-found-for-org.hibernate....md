@@ -9,7 +9,7 @@ org.hibernate.SessionFactory
 ```
 
 1. Verifique se o arquivo `hibernate.cfg.xml` está num local adequado. Geralmente em `src/hibernate.cfg.xml`. Verifique se ele pode ser visto na raiz do classplath de sua aplicação.
-2. Verifique se a senha de conexão ao banco de dados no arquivo de configurações do Hibernate está correta
+2. Verifique se a senha de conexão ao banco de dados no arquivo de configurações do Hibernate (`hibernate.cfg.xml`) está correta
 
    ```xml
    <property name="hibernate.connection.password"></property>
