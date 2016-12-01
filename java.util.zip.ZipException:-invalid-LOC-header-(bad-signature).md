@@ -5,7 +5,7 @@ Este problema costuma acontecer quando algum pacote jar utilizado pelo projeto e
 
 ## Troubleshooting
 
-1. Utilize a linha de comando do seu sistema para verificar se o arquivo realmente é inválido;
+1. Utilize [este script](https://github.com/approx/java-troubleshooting/blob/master/trbl-invalid-jar-files.bat) de linha de comando do seu sistema para verificar se o arquivo realmente é inválido. O script basicamente acessa diretórios comuns de JARs e verifica-os usando o seguinte comando:
 
    ```shell
    $ jar tf hibernate-core-5.0.11.Final.jar
