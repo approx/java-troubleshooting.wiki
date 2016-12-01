@@ -4,5 +4,5 @@ Isso acontece quando há outro servidor utilizando a mesma porta reservada para 
 * Já existe o Apache Tomcat instalado e configurado para que seu serviço inicialize junto com o computador;
 
 ## Troubleshooting
-1. Pare todos os servidores que porventura estiverem rodando;
+1. Pare todos os servidores integrados à IDE que porventura estejam rodando;
 
