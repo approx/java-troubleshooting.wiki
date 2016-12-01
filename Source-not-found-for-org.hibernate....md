@@ -30,4 +30,4 @@ org.hibernate.SessionFactory
      </dependency>
      ```
 
-4. *Solução botão-vermelho*: Desinstale a IDE e reinstale-a.
+4. *Solução botão-vermelho*: Desinstale a IDE, reinstale-a e importe seu projeto novamente.
