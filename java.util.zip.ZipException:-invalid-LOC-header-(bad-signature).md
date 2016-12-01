@@ -1,7 +1,7 @@
 Este problema costuma acontecer quando algum pacote jar utilizado pelo projeto está corrompido.
 
 ## Cenários
-* Há casos em que, após migrar o ambiente de desenvolvimento de uma máquina para outra, há uma falha ao tentar ler o arquivo de manifesto de JARs como o `hibernate-core-5.0.11.Final.jar` (este localizado em `%USERPROFILE%/.m2/repository/org/hibernate/hibernate-core/5.0.11.Final/`)
+* Há casos em que, após migrar o ambiente de desenvolvimento de uma máquina para outra, há uma falha ao tentar ler o arquivo de manifesto de JARs como o `hibernate-core-5.0.11.Final.jar` (em `%USERPROFILE%/.m2/repository/org/hibernate/hibernate-core/5.0.11.Final/`)
 
 ## Troubleshooting
 
